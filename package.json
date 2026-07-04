@@ -49,7 +49,6 @@
 		"typescript": "^5.8.3"
 	},
 	"dependencies": {
-		"@rbxts/ripple": "^0.9.3",
 		"@rbxts/services": "^1.5.5",
 		"@rbxts/set-timeout": "^1.1.2"
 	},
