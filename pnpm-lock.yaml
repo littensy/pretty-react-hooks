@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       '@rbxts/ripple':
-        specifier: ^0.9.3
-        version: 0.9.3
+        specifier: ^0.10.2
+        version: 0.10.2
       '@rbxts/services':
         specifier: ^1.5.5
         version: 1.5.5
@@ -171,8 +171,8 @@ packages:
   '@rbxts/react@17.3.0-alpha.1':
     resolution: {integrity: sha512-l2KYYxSj5pOKA2/QelbQRiqQjbI6SRMv8mrmIjc7xpAzuw728aumJ6V6Ol0lrQO/Qt5LVQ8En2L+6C6Lt4sLqA==}
 
-  '@rbxts/ripple@0.9.3':
-    resolution: {integrity: sha512-GmwjQl7a8pvGPGQYLmaAcf2RBPpneOL5P1+U8CzTHt9tBhCdk0TEJ/MQoTv9JnHD62RMBE1jogQBvuGgl9VXAg==}
+  '@rbxts/ripple@0.10.2':
+    resolution: {integrity: sha512-IakL24BomX5BX0CZSMjDSZdCUNwRbTA6GP+H62qgXQymql3h9MLjit4Jsaz9+NLrKAZfNKSfajMREr/fJkNEdw==}
 
   '@rbxts/services@1.5.5':
     resolution: {integrity: sha512-Hu7QH2ecefS60zpakKG3T2vgABydoOJqpSG7nXr59wFAbPk/cA+OcsntYPHUWyHAat0VFGZ5jNZLTLdiqfssvg==}
@@ -537,7 +537,7 @@ packages:
 
   glob@7.2.3:
     resolution: {integrity: sha512-nFR0zLpU2YCaRxwoCJvL6UvCH2JFyFVIvwTLsIf21AuHlMskA1hhTdk+LlYJtOlYt9v6dvszD2BGRqBL+iQK9Q==}
-    deprecated: Glob versions prior to v9 are no longer supported
+    deprecated: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
 
   globals@13.24.0:
     resolution: {integrity: sha512-AhO5QUcj8llrbG09iWhPU2B204J1xnPeL8kQmVorSsy+Sjj1sk8gIyh6cUocGmH4L0UuhAJy+hJMRA4mgA4mFQ==}
@@ -1039,7 +1039,7 @@ snapshots:
     dependencies:
       '@rbxts-js/react': 17.1.20-ts.1
 
-  '@rbxts/ripple@0.9.3': {}
+  '@rbxts/ripple@0.10.2': {}
 
   '@rbxts/services@1.5.5': {}
 

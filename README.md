@@ -15,7 +15,6 @@ If you find a bug or have a feature request, please [open an issue](https://gith
 
 Check out some featured hooks:
 
--   [🦾 `useMotion`](src/use-motion/) - Creates a memoized Motion object set to the given initial value. Returns a binding that updates with the Motion, along with the Motion object.
 -   [⏱️ `useAsync`](src/use-async/) - A hook that runs an async function and returns the result and status
 -   [⚙️ `useTagged`](src/use-tagged/) - Tracks and returns a list of all instances with the given tag
 
@@ -37,6 +36,14 @@ npm install @rbxts/pretty-react-hooks
 yarn add @rbxts/pretty-react-hooks
 pnpm add @rbxts/pretty-react-hooks
 ```
+
+&nbsp;
+
+## 🎨 Ripple
+
+For Ripple hooks, see [here](https://github.com/littensy/ripple/tree/main/packages/react-ripple). This adds hooks such as:
+
+-   [🦾 `useMotion`](src/use-motion/) - Creates a memoized Motion object set to the given initial value. Returns a binding that updates with the Motion, along with the Motion object.
 
 &nbsp;
 
